@@ -1,0 +1,9 @@
+# Competition data & submissions (do not publish raw data)
+*.csv
+*.zip
+__MACOSX/
+
+# Python cache
+__pycache__/
+*.pyc
+.DS_Store

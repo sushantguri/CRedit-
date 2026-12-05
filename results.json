@@ -1,0 +1,28 @@
+{
+  "individual_models": {
+    "Logistic Regression": 0.7296518498875244,
+    "LightGBM": 0.7331819126907885,
+    "XGBoost": 0.8717440597292917,
+    "LightGBM v2": 0.8351696999724282,
+    "Extra Trees": 0.8318354783947597
+  },
+  "ensemble_scores": {
+    "Rank All 5": 0.8396532351850978,
+    "Rank 3 Boosting": 0.8340542161741118,
+    "Rank LGB+XGB+LR": 0.830073205763949,
+    "Weighted Blend": 0.8565823931062355
+  },
+  "best_model": "XGBoost",
+  "best_ap": 0.8717440597292917,
+  "best_weights": null,
+  "fraud_rate": 0.0017254783939006345,
+  "train_shape": [
+    199365,
+    32
+  ],
+  "test_shape": [
+    85442,
+    31
+  ],
+  "n_features_engineered": 64
+}
